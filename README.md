@@ -6,7 +6,7 @@ Team Fortress 2 (TF2) is a popular team-based multiplayer first-person shooter d
 
 ## 📥 Download Hack For TF2
 
-[![DOWNLOAD TF2 HACK](https://img.shields.io/badge/DOWNLOAD-TF2_HACK-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD TF2 HACK](https://img.shields.io/badge/DOWNLOAD-TF2_HACK-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Security notice:** The download destination and file have not been independently verified. Be careful when accessing unfamiliar files, and never share your Steam account credentials with third-party services.
 
